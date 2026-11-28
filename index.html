@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geetika Parakh — Projects</title>
+<meta name="description" content="Selected projects by Geetika Parakh: AI health tools, medical imaging research, and full-stack apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f3ee;
+    --card: #fffdf9;
+    --ink: #1c1a17;
+    --muted: #6b655c;
+    --line: #e3ddd3;
+    --accent: #c2410c;
+    --accent-soft: #fbe9df;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Inter", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151412;
+      --card: #1d1b18;
+      --ink: #f1ece4;
+      --muted: #a39b8f;
+      --line: #2f2b26;
+      --accent: #fb923c;
+      --accent-soft: #3a2416;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+  /* nav */
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 28px 0;
+    font-family: var(--mono); font-size: 13px;
+  }
+  nav .mark { font-weight: 500; text-decoration: none; }
+  nav ul { display: flex; gap: 24px; list-style: none; }
+  nav ul a { text-decoration: none; color: var(--muted); }
+  nav ul a:hover { color: var(--ink); }
+
+  /* hero */
+  header.hero { padding: 72px 0 88px; }
+  .eyebrow {
+    font-family: var(--mono); font-size: 13px; color: var(--accent);
+    letter-spacing: .02em; margin-bottom: 20px;
+  }
+  h1 {
+    font-family: var(--serif); font-weight: 400;
+    font-size: clamp(40px, 6.4vw, 72px);
+    line-height: 1.05; letter-spacing: -0.02em;
+    max-width: 18ch;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .lede { margin-top: 28px; max-width: 54ch; color: var(--muted); font-size: 19px; }
+  .hero-links { margin-top: 36px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 18px; border-radius: 999px;
+    font-size: 15px; font-weight: 500; text-decoration: none;
+    border: 1px solid var(--ink);
+    transition: background .15s, color .15s;
+  }
+  .btn.primary { background: var(--ink); color: var(--bg); }
+  .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+  .btn.ghost:hover { background: var(--ink); color: var(--bg); }
+
+  /* section heads */
+  .section-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 1px solid var(--line); padding-top: 20px; margin-bottom: 36px;
+  }
+  .section-head h2 { font-family: var(--serif); font-weight: 400; font-size: 30px; }
+  .section-head span { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+
+  /* projects */
+  .projects { display: grid; gap: 20px; margin-bottom: 96px; }
+  .project {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 36px; display: grid; grid-template-columns: 1fr 260px; gap: 40px;
+    transition: border-color .2s, transform .2s;
+  }
+  .project:hover { border-color: var(--muted); transform: translateY(-2px); }
+  .project .num { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  .project h3 {
+    font-family: var(--serif); font-weight: 600; font-size: 28px;
+    line-height: 1.2; margin: 8px 0 6px; letter-spacing: -0.01em;
+  }
+  .project .kind { font-size: 14px; color: var(--accent); font-weight: 500; margin-bottom: 16px; }
+  .project p { color: var(--muted); max-width: 52ch; }
+  .project ul.points { margin: 18px 0 0 0; list-style: none; display: grid; gap: 8px; }
+  .project ul.points li { padding-left: 20px; position: relative; font-size: 15.5px; }
+  .project ul.points li::before {
+    content: ""; position: absolute; left: 2px; top: .7em;
+    width: 8px; height: 1.5px; background: var(--accent);
+  }
+  .side { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags span {
+    font-family: var(--mono); font-size: 12px;
+    padding: 4px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--ink);
+  }
+  .repo-link {
+    font-family: var(--mono); font-size: 13px; text-decoration: none;
+    display: inline-flex; gap: 6px; align-items: center;
+    border-bottom: 1px solid var(--line); padding-bottom: 2px; align-self: flex-start;
+  }
+  .repo-link:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* metric mini-chart */
+  .metric { font-size: 13px; }
+  .metric .label { font-family: var(--mono); color: var(--muted); margin-bottom: 10px; }
+  .bar-row { display: grid; grid-template-columns: 90px 1fr 38px; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .bar-row .name { color: var(--muted); font-size: 12px; }
+  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--muted); border-radius: 4px; }
+  .bar-row.best .bar i { background: var(--accent); }
+  .bar-row.best .name, .bar-row.best .val { color: var(--ink); font-weight: 600; }
+  .bar-row .val { font-family: var(--mono); font-size: 12px; text-align: right; }
+
+  /* smaller builds */
+  .small { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-bottom: 96px; }
+  .small a {
+    display: block; text-decoration: none; padding: 18px 20px;
+    border: 1px solid var(--line); border-radius: 14px;
+    transition: border-color .2s;
+  }
+  .small a:hover { border-color: var(--accent); }
+  .small strong { display: block; font-weight: 500; font-size: 15.5px; }
+  .small small { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+
+  /* footer */
+  footer {
+    border-top: 1px solid var(--line); padding: 48px 0 64px;
+    display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px;
+  }
+  footer h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; }
+  footer .links { display: flex; gap: 20px; font-family: var(--mono); font-size: 14px; }
+  footer .links a { text-decoration: none; border-bottom: 1px solid var(--line); }
+  footer .links a:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* entrance */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .project:hover { transform: none; }
+  }
+
+  @media (max-width: 760px) {
+    nav ul { gap: 16px; }
+    header.hero { padding: 40px 0 64px; }
+    .project { grid-template-columns: 1fr; padding: 26px; gap: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <a class="mark" href="#">geetika.parakh</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#more">More</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">Software Developer · Machine Learning · Full-Stack</div>
+    <h1>Geetika Parakh</h1>
+    <p class="lede">
+      Software developer working across full-stack web and mobile development
+      and applied machine learning. Recent work includes a multi-view
+      deep-learning model for mammogram classification, a Gemini-powered care
+      app, and role-based management systems in Spring Boot and React Native.
+    </p>
+    <div class="hero-links">
+      <a class="btn primary" href="#work">Projects ↓</a>
+      <a class="btn ghost" href="mailto:parakhgeetika@gmail.com">Email</a>
+      <a class="btn ghost" href="https://github.com/geetikaparakh" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+
+  <section id="work">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <span>Featured</span>
+    </div>
+
+    <div class="projects">
+
+      <article class="project reveal">
+        <div>
+          <h3>Smriti Karuna</h3>
+          <div class="kind">AI memory care companion</div>
+          <p>
+            A memory care application for people living with dementia, paired with
+            a monitoring dashboard for caregivers.
+          </p>
+          <ul class="points">
+            <li>Orientation screen for the user: who, where, what day it is</li>
+            <li>Daily routine tracking and spoken audio reminders</li>
+            <li>Live trends for carers, powered by the Gemini API on the server</li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="tags">
+            <span>React 19</span><span>TypeScript</span><span>Gemini API</span>
+            <span>Express</span><span>Tailwind</span><span>Vite</span>
+          </div>
+          <a class="repo-link" href="https://github.com/geetikaparakh/Smriti" target="_blank" rel="noopener">View code ↗</a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <h3>Multi-view Mammogram Classification</h3>
+          <div class="kind">Medical imaging research</div>
+          <p>
+            Classifies breast masses and calcifications by combining the two
+            standard mammogram views (CC and MLO). It uses a consistency-based
+            fusion model that I compared against single-view baselines.
+          </p>
+          <ul class="points">
+            <li>Full pipeline: preprocessing, data segregation, bounding-box models</li>
+            <li>Experiments with CC/MLO fusion and left/right comparison</li>
+            <li>Mass detection: 0.87 sensitivity and 0.81 F1 on the test set</li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="metric">
+            <div class="label">Test AUC · mass</div>
+            <div class="bar-row"><span class="name">CC only</span><span class="bar"><i style="width:69.6%"></i></span><span class="val">.696</span></div>
+            <div class="bar-row"><span class="name">MLO only</span><span class="bar"><i style="width:72.5%"></i></span><span class="val">.725</span></div>
+            <div class="bar-row"><span class="name">Simple fusion</span><span class="bar"><i style="width:75.7%"></i></span><span class="val">.757</span></div>
+            <div class="bar-row best"><span class="name">Proposed</span><span class="bar"><i style="width:79.2%"></i></span><span class="val">.792</span></div>
+          </div>
+          <div class="tags"><span>Python</span><span>Deep learning</span><span>Jupyter</span></div>
+          <a class="repo-link" href="https://github.com/geetikaparakh/mammogram-classification" target="_blank" rel="noopener">View code ↗</a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <h3>GATED</h3>
+          <div class="kind">Mobile app for residential communities</div>
+          <p>
+            A cross-platform app for gated housing societies. Residents sign up,
+            and the app checks their apartment against the society's registry.
+            From there they can manage everyday society life on their phone.
+          </p>
+          <ul class="points">
+            <li>Sign-up checked against a registry of societies and flats stored in Supabase</li>
+            <li>Runs on iOS, Android and the web from a single codebase</li>
+            <li>Seeded with demo societies in five Indian cities</li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="tags">
+            <span>React Native</span><span>Expo Router</span><span>TypeScript</span><span>Supabase</span>
+          </div>
+          <a class="repo-link" href="https://github.com/geetikaparakh/Software-Engineering-Project" target="_blank" rel="noopener">View code ↗</a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div>
+          <h3>Apartment Tracker</h3>
+          <div class="kind">Society management web app</div>
+          <p>
+            A Spring Boot app for running a society, with separate roles for
+            admins, residents and maintenance heads. It covers complaints,
+            staff, facility bookings and monthly bills.
+          </p>
+          <ul class="points">
+            <li>Complaints routed to the right department, with a full timeline and reopen flow</li>
+            <li>Facility booking that blocks overlapping time slots</li>
+            <li>Login backed by a database with BCrypt-hashed passwords and role-based access</li>
+          </ul>
+        </div>
+        <div class="side">
+          <div class="tags">
+            <span>Java 17</span><span>Spring Boot</span><span>Spring Security</span><span>SQL</span>
+          </div>
+          <a class="repo-link" href="https://github.com/geetikaparakh/ApartmentTracker" target="_blank" rel="noopener">View code ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="more">
+    <div class="section-head">
+      <h2>Smaller builds</h2>
+      <span>where I started</span>
+    </div>
+    <div class="small">
+      <a class="reveal" href="https://github.com/geetikaparakh/weather-app" target="_blank" rel="noopener"><strong>Weather App</strong><small>HTML · CSS · JS</small></a>
+      <a class="reveal" href="https://github.com/geetikaparakh/to-do-list" target="_blank" rel="noopener"><strong>To-Do List</strong><small>HTML · CSS · JS</small></a>
+      <a class="reveal" href="https://github.com/geetikaparakh/isteteampage" target="_blank" rel="noopener"><strong>ISTE Team Page</strong><small>HTML · CSS</small></a>
+      <a class="reveal" href="https://github.com/geetikaparakh/random_die" target="_blank" rel="noopener"><strong>Random n-sided Die</strong><small>C++</small></a>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <div class="links">
+      <a href="mailto:parakhgeetika@gmail.com">parakhgeetika@gmail.com</a>
+      <a href="https://github.com/geetikaparakh" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+</div>
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
