@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Geetika Parakh</title>
+<meta name="description" content="All projects by Geetika Parakh: an AI memory care companion, multi-view mammogram classification, a residential community app, and a society management system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap nav-inner">
+    <a class="mark" href="index.html">Geetika Parakh</a>
+    <ul>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="resume.pdf">Résumé</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero compact" data-enter>
+    <div class="wrap">
+      <p class="eyebrow">Four projects, 2024 to now</p>
+      <h1>Projects</h1>
+      <p class="lede">
+        Applied machine learning, full-stack web, and cross-platform mobile.
+        Each one ships a working system, and the code for all four is on GitHub.
+      </p>
+    </div>
+  </section>
+
+  <section id="all">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>All projects</h2>
+        <p class="note">Most recent first</p>
+      </div>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="p-head">
+            <h3>Smriti Karuna</h3>
+            <p class="kind">AI memory care companion</p>
+          </div>
+          <div class="p-body">
+            <p>
+              A memory care application for people living with dementia, paired
+              with a monitoring dashboard for caregivers.
+            </p>
+            <ul class="points">
+              <li>Orientation screen for the user: who, where, what day it is</li>
+              <li>Daily routine tracking and spoken audio reminders</li>
+              <li>Live trends for carers, powered by the Gemini API on the server</li>
+            </ul>
+          </div>
+          <div class="side">
+            <p class="stack">React 19 · TypeScript · Gemini API<br>Express · Tailwind · Vite</p>
+            <a class="repo" href="https://github.com/geetikaparakh/Smriti" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="p-head">
+            <h3>Multi-view Mammogram Classification</h3>
+            <p class="kind">Medical imaging research</p>
+          </div>
+          <div class="p-body">
+            <p>
+              Classifies breast masses and calcifications by combining the two
+              standard mammogram views, CC and MLO. It uses a consistency-based
+              fusion model that I compared against single-view baselines.
+            </p>
+            <ul class="points">
+              <li>Full pipeline: preprocessing, data segregation, bounding-box models</li>
+              <li>Experiments with CC/MLO fusion and left/right comparison</li>
+              <li>Mass detection: 0.87 sensitivity and 0.81 F1 on the test set</li>
+            </ul>
+          </div>
+          <div class="side">
+            <div class="metric">
+              <p class="label">Test AUC, mass detection</p>
+              <div class="bar-row"><span class="name">CC only</span><span class="bar"><i style="width:69.6%"></i></span><span class="val">.696</span></div>
+              <div class="bar-row"><span class="name">MLO only</span><span class="bar"><i style="width:72.5%"></i></span><span class="val">.725</span></div>
+              <div class="bar-row"><span class="name">Simple fusion</span><span class="bar"><i style="width:75.7%"></i></span><span class="val">.757</span></div>
+              <div class="bar-row best"><span class="name">Proposed</span><span class="bar"><i style="width:79.2%"></i></span><span class="val">.792</span></div>
+            </div>
+            <p class="stack">Python · Deep learning · Jupyter</p>
+            <a class="repo" href="https://github.com/geetikaparakh/mammogram-classification" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="p-head">
+            <h3>GATED</h3>
+            <p class="kind">Mobile app for residential communities</p>
+          </div>
+          <div class="p-body">
+            <p>
+              A cross-platform app for gated housing societies. Residents sign
+              up, and the app checks their apartment against the society's
+              registry. From there they can manage everyday society life on
+              their phone.
+            </p>
+            <ul class="points">
+              <li>Sign-up checked against a registry of societies and flats stored in Supabase</li>
+              <li>Runs on iOS, Android and the web from a single codebase</li>
+              <li>Seeded with demo societies in five Indian cities</li>
+            </ul>
+          </div>
+          <div class="side">
+            <p class="stack">React Native · Expo Router<br>TypeScript · Supabase</p>
+            <a class="repo" href="https://github.com/geetikaparakh/Software-Engineering-Project" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="p-head">
+            <h3>Apartment Tracker</h3>
+            <p class="kind">Society management web app</p>
+          </div>
+          <div class="p-body">
+            <p>
+              A Spring Boot app for running a society, with separate roles for
+              admins, residents and maintenance heads. It covers complaints,
+              staff, facility bookings and monthly bills.
+            </p>
+            <ul class="points">
+              <li>Complaints routed to the right department, with a full timeline and reopen flow</li>
+              <li>Facility booking that blocks overlapping time slots</li>
+              <li>Login backed by a database with BCrypt-hashed passwords and role-based access</li>
+            </ul>
+          </div>
+          <div class="side">
+            <p class="stack">Java 17 · Spring Boot<br>Spring Security · SQL</p>
+            <a class="repo" href="https://github.com/geetikaparakh/ApartmentTracker" target="_blank" rel="noopener">View code</a>
+          </div>
+        </article>
+
+        <p class="more-line"><a href="index.html">Back to home</a></p>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="closing" id="contact">
+  <div class="wrap">
+    <div class="footer-inner">
+      <div>
+        <h2>Contact</h2>
+        <p class="lede">Open to internships and collaboration.</p>
+      </div>
+      <div class="inline-links">
+        <a href="mailto:parakhgeetika@gmail.com">parakhgeetika@gmail.com</a>
+        <a href="https://www.linkedin.com/in/geetika-parakh-783806322" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/geetikaparakh" target="_blank" rel="noopener">GitHub</a>
+        <a href="resume.pdf">Résumé</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
