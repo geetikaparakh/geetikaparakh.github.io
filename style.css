@@ -1,7 +1,7 @@
 /* Geetika Parakh — portfolio
    Type:    Instrument Serif (display, roman only) + Instrument Sans (text)
    Spacing: every gap, pad and margin is a multiple of 4px
-   Colour:  cobalt accent, light and dark */
+   Colour:  fig accent (#b93f4c, after the inside of a fig), light and dark */
 
 :root {
   /* 4-point spacing scale */
@@ -14,8 +14,9 @@
   --surface: #f4f4f4;
   --ink: #111111;
   --muted: #585858;
-  --accent: #1a4be0;
-  --accent-hover: #1540c4;
+  --accent: #b93f4c;
+  /* Reserved for a button, should one come back. */
+  --accent-hover: #a23744;
   --accent-ink: #ffffff;
   --line: #e4e4e4;
   --bar: #c4c4c4;
@@ -34,8 +35,10 @@
     --surface: #1e1e1e;
     --ink: #ffffff;
     --muted: #a8a8a8;
-    --accent: #6e8eff;
-    --accent-hover: #8aa6ff;
+    /* Lifted off #b93f4c: the full strength reads at 3.5:1 on #111111,
+       this tint at 7.1:1. */
+    --accent: #e8808c;
+    --accent-hover: #f2a0a9;
     --accent-ink: #111111;
     --line: #2a2a2a;
     --bar: #3a3a3a;
