@@ -3,17 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Geetika Parakh — Software Developer</title>
-<meta name="description" content="Geetika Parakh builds full-stack web and mobile apps and applied machine learning systems, including a multi-view deep-learning model for mammogram classification.">
+<title>Geetika Parakh — Machine learning and full-stack software</title>
+<meta name="description" content="Geetika Parakh builds full-stack web and mobile applications and machine learning systems, including a multi-view deep-learning model for mammogram classification.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="nav">
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#work">Skip to content</a>
   <div class="wrap nav-inner">
     <a class="mark" href="index.html">Geetika Parakh</a>
     <ul>
@@ -26,22 +28,37 @@
 
 <main id="main">
 
-  <section class="hero" data-enter>
-    <div class="wrap">
-      <p class="eyebrow">Software developer — machine learning and full-stack</p>
-      <h1>Geetika Parakh</h1>
-      <p class="lede">
-        I build full-stack web and mobile applications and applied machine
-        learning systems. Recent work includes a multi-view deep-learning model
-        for mammogram classification, a Gemini-powered care app, and role-based
-        management systems in Spring Boot and React Native.
-      </p>
-      <div class="actions">
-        <a class="btn" href="mailto:parakhgeetika@gmail.com">Email me</a>
-        <div class="inline-links">
-          <a href="https://www.linkedin.com/in/geetika-parakh-783806322" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/geetikaparakh" target="_blank" rel="noopener">GitHub</a>
-          <a href="resume.pdf">Résumé</a>
+  <section class="stage" data-stage data-enter>
+    <div class="pin">
+      <div class="scene">
+        <!-- One source at full width: the stage cover-crops to portrait on a
+             phone, so a narrow file would be blown up, not saved. -->
+        <img class="plate"
+             src="fig-tree.jpg"
+             width="1536" height="864"
+             alt="A fig branch heavy with ripe figs, over a valley under morning mist."
+             fetchpriority="high" decoding="async">
+        <div class="scene-light" aria-hidden="true"></div>
+        <div class="scene-scrim" aria-hidden="true"></div>
+        <div class="scene-floor" aria-hidden="true"></div>
+      </div>
+
+      <div class="wrap stage-copy enter">
+        <p class="eyebrow">Geetika Parakh</p>
+        <h1>Machine learning and full-stack software</h1>
+        <p class="lede">
+          I build web and mobile applications and the machine learning that
+          runs inside them: a multi-view deep-learning model for mammogram
+          classification, a care app built on the Gemini API, and role-based
+          management systems in Spring Boot and React Native.
+        </p>
+        <div class="actions">
+          <a class="btn" href="mailto:parakhgeetika@gmail.com">Email me</a>
+          <div class="inline-links">
+            <a href="https://www.linkedin.com/in/geetika-parakh-783806322" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/geetikaparakh" target="_blank" rel="noopener">GitHub</a>
+            <a href="resume.pdf">Résumé</a>
+          </div>
         </div>
       </div>
     </div>
@@ -59,7 +76,7 @@
         <article class="project">
           <div class="p-head">
             <h3>Smriti Karuna</h3>
-            <p class="kind">AI memory care companion</p>
+            <p class="kind">Memory care app with a caregiver dashboard</p>
           </div>
           <div class="p-body">
             <p>
@@ -69,7 +86,7 @@
             <ul class="points">
               <li>Orientation screen for the user: who, where, what day it is</li>
               <li>Daily routine tracking and spoken audio reminders</li>
-              <li>Live trends for carers, powered by the Gemini API on the server</li>
+              <li>Trends for carers, computed with the Gemini API on the server</li>
             </ul>
           </div>
           <div class="side">
@@ -86,8 +103,8 @@
           <div class="p-body">
             <p>
               Classifies breast masses and calcifications by combining the two
-              standard mammogram views, CC and MLO. It uses a consistency-based
-              fusion model that I compared against single-view baselines.
+              standard mammogram views, CC and MLO, with a consistency-based
+              fusion model measured against single-view baselines.
             </p>
             <ul class="points">
               <li>Full pipeline: preprocessing, data segregation, bounding-box models</li>
@@ -117,8 +134,7 @@
             <p>
               A cross-platform app for gated housing societies. Residents sign
               up, and the app checks their apartment against the society's
-              registry. From there they can manage everyday society life on
-              their phone.
+              registry before letting them in.
             </p>
             <ul class="points">
               <li>Sign-up checked against a registry of societies and flats stored in Supabase</li>
@@ -132,7 +148,7 @@
           </div>
         </article>
 
-        <p class="more-line"><a href="projects.html">See all projects</a></p>
+        <p class="more-line"><a href="projects.html">See all four projects</a></p>
 
       </div>
     </div>
@@ -143,10 +159,7 @@
 <footer class="closing" id="contact">
   <div class="wrap">
     <div class="footer-inner">
-      <div>
-        <h2>Contact</h2>
-        <p class="lede">Open to internships and collaboration.</p>
-      </div>
+      <h2>Contact</h2>
       <div class="inline-links">
         <a href="mailto:parakhgeetika@gmail.com">parakhgeetika@gmail.com</a>
         <a href="https://www.linkedin.com/in/geetika-parakh-783806322" target="_blank" rel="noopener">LinkedIn</a>
@@ -157,5 +170,6 @@
   </div>
 </footer>
 
+<script src="camera.js" defer></script>
 </body>
 </html>
