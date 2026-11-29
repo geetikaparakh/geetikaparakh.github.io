@@ -184,7 +184,7 @@ h3 {
 }
 
 /* With the plate in, the camera gets its travel. */
-.stage:has(.plate) { height: 240svh; }
+.stage:has(.plate) { height: 185svh; }
 
 .pin {
   position: sticky;
@@ -238,12 +238,18 @@ h3 {
   transform: translateX(calc(var(--t) * -5%));
 }
 
-/* Seats the plate against the page below it. */
+/* Dissolves the plate into the page below, so the stage has no bottom edge.
+   The gradient has to land on the page's own background, not a near miss. */
 .scene-floor {
   top: auto;
   bottom: 0;
-  height: 20%;
-  background: linear-gradient(to bottom, transparent, rgba(214, 222, 228, 0.8));
+  height: 42%;
+  background:
+    linear-gradient(to bottom,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.34) 42%,
+      rgba(255, 255, 255, 0.82) 76%,
+      #ffffff 100%);
 }
 
 /* Hero copy rides the same camera. */
@@ -272,15 +278,15 @@ h3 {
         rgba(10, 13, 17, 0.44) 50%,
         rgba(10, 13, 17, 0) 70%);
   }
-  .scene-floor { background: linear-gradient(to bottom, transparent, rgba(8, 10, 14, 0.88)); }
+  .scene-floor {
+    background:
+      linear-gradient(to bottom,
+        rgba(17, 17, 17, 0) 0%,
+        rgba(17, 17, 17, 0.34) 42%,
+        rgba(17, 17, 17, 0.82) 76%,
+        #111111 100%);
+  }
   .stage-copy .lede { color: #ccd5de; }
-}
-
-.eyebrow {
-  font-size: 16px;
-  font-weight: 500;
-  color: var(--accent);
-  margin-bottom: var(--s4);
 }
 
 .lede {
@@ -291,31 +297,7 @@ h3 {
   color: var(--muted);
 }
 
-/* Actions ---------------------------------------------------------------- */
-
-.actions {
-  margin-top: var(--s8);
-  display: flex;
-  align-items: center;
-  gap: var(--s4) var(--s8);
-  flex-wrap: wrap;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: 48px;
-  padding: 0 var(--s6);
-  border-radius: var(--s1);
-  background: var(--accent);
-  color: var(--accent-ink);
-  font-size: 16px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: transform .12s ease, background .15s ease;
-}
-.btn:hover { background: var(--accent-hover); transform: translateY(-2px); }
-.btn:active { transform: translateY(0); }
+/* Links ------------------------------------------------------------------ */
 
 
 .inline-links {
@@ -334,7 +316,6 @@ h3 {
 }
 .inline-links a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
-.stage-copy .inline-links a { border-bottom-color: rgba(120, 130, 140, 0.5); }
 
 /* Section heads ---------------------------------------------------------- */
 
@@ -507,7 +488,6 @@ footer.closing { padding-bottom: var(--s20); }
     opacity: 1 !important;
   }
   [data-enter] .enter > * { animation: none; }
-  .btn:hover { transform: none; }
 }
 
 /* Medium ----------------------------------------------------------------- */
@@ -587,9 +567,8 @@ footer.closing { padding-bottom: var(--s20); }
 
 @media (max-width: 560px) {
   :root { --gutter: var(--s5); }
-  .stage:has(.plate) { height: 200svh; }
+  .stage:has(.plate) { height: 155svh; }
   .hero { padding: var(--s12) 0 var(--s10); }
-  .btn { width: 100%; justify-content: center; }
   .metric { max-width: 100%; }
   section + section { margin-top: var(--s16); }
   footer.closing { padding-bottom: var(--s16); }
